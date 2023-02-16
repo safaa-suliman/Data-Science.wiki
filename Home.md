@@ -1,5 +1,5 @@
    
-Conflict analysis in Sudan after coup
+**# Conflict analysis in Sudan after coup**
 There is many questions like:
 1.	Number of protests after coup day?
 2.	Number of fatalities over all Sudan, and number of fatalities in each state.
