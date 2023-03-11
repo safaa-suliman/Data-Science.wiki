@@ -33,7 +33,7 @@ Also 2 figures below shows the impact of the conflict in Sudan on civilians, bas
 region.
 
 
-
+![image](https://user-images.githubusercontent.com/120365359/224510688-cea09057-6018-4159-a0bc-aac66b87ac6e.png)
 
 
 
