@@ -32,7 +32,10 @@ This figure how has the conflict in Sudan evolved over 2021.
 Also 2 figures below shows the impact of the conflict in Sudan on civilians, based on conflicit type and 
 region.
 
+![image](https://user-images.githubusercontent.com/120365359/224511199-540c39a8-5869-4b69-bd8b-b088b985472d.png)
 
+
+![image](https://user-images.githubusercontent.com/120365359/224511188-c3a7a6ec-018a-484a-a8d1-51c2cc9372c7.png)
 
 
 
